@@ -9,7 +9,8 @@ The `input()` function is used to get information from the user while a program 
 **Example:**
 
 ```
-name = input("Enter your name: ")print("Hello", name)
+name = input("Enter your name: ")
+print("Hello", name)
 ```
 
 **Output:**
@@ -37,7 +38,8 @@ Common type conversion functions:
 **Example:**
 
 ```
-age = input("Enter your age: ")age = int(age)print(age + 5)
+age = input("Enter your age: ")
+age = int(age)print(age + 5)
 ```
 
 **Output:**
@@ -64,7 +66,12 @@ Arithmetic operators are used to perform mathematical calculations.
 ### **4. Taking Two Numbers as Input**
 
 ```
-num1 = int(input("Enter first number: "))num2 = int(input("Enter second number: "))print("Addition:", num1 + num2)print("Subtraction:", num1 - num2)print("Multiplication:", num1 * num2)print("Division:", num1 / num2)
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+print("Addition:", num1 + num2)
+print("Subtraction:", num1 - num2)
+print("Multiplication:", num1 * num2)
+print("Division:", num1 / num2)
 ```
 
 ### **5. Simple Calculator – Mini Project 🧮**
@@ -73,17 +80,6 @@ num1 = int(input("Enter first number: "))num2 = int(input("Enter second number: 
 
 
 
-### **6. Practice Tasks**
-
-Try these programs yourself:
-
-1. Ask the user for their name and age, then display a welcome message.
-2. Take two numbers and calculate their sum.
-3. Convert temperature from Celsius to Fahrenheit.
-4. Calculate the area of a rectangle.
-5. Calculate the total price of items using quantity and price.
-6. Build a simple calculator.
 
 
 
-**Day 3 goal:** Understand how to take input, convert data types, perform calculations and build a working calculator.
