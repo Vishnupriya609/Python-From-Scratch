@@ -1,0 +1,247 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyNEynQhJlX22Z5PfWTGj92M",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/Vishnupriya609/Python-From-Scratch/blob/main/Day3\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# User input - The input function allows users to type values into your program\n",
+        "\n",
+        "#input function\n",
+        "userName = input(\"What's your name?\")\n",
+        "\n",
+        "#if you give here string or character then it gives the valueError\n",
+        "age = int(input(\"What's your age?\"))\n",
+        "\n",
+        "print(f\"Hello, {userName}\")\n",
+        "print(f\"your age is {age}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "v7Ez9cee3UDB",
+        "outputId": "89db4ff3-c6e2-47a8-8974-36dfdb149a77"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "What's your name?priya\n",
+            "What's your age?21\n",
+            "Hello, priya\n",
+            "your age is 21\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Enter Three Numbers\n",
+        "num1 = input(\"Enter a number1:\")\n",
+        "num2 = input(\"Enter a number2: \")\n",
+        "num3 = input(\"Enter a number3: \")\n",
+        "\n",
+        "#Type Conversion\n",
+        "num1 = int(num1)\n",
+        "num2 = float(num2)\n",
+        "num3 = str(num3)\n",
+        "\n",
+        "print(f\"The int Doubled number is {num1 * 2}\")\n",
+        "print(f\"The float doubled number is {num2 * 2}\")\n",
+        "print(f\"The string doubled number is {num3 * 2}\")\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "pELzsWZi483L",
+        "outputId": "ca6aff1c-2da4-4334-820a-709c5439e89b"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number:2 \n",
+            "Enter a number2: 2222\n",
+            "Enter a number3: 2323\n",
+            "The int Doubled number is 4\n",
+            "The float doubled number is 4444.0\n",
+            "The string doubled number is 23232323\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Enter Two Numbers\n",
+        "number1 = int(input(\"Enter a number1: \"))\n",
+        "number2 = int(input(\"Enter a number2: \"))\n",
+        "\n",
+        "# Sum of two numbers\n",
+        "result = number1 + number2\n",
+        "print(f\"The sum of {number1} and {number2} = {result}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "sxe_Yn4B8Iw_",
+        "outputId": "f1041147-78bb-4479-8773-64d6f3a70f31"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number1: 12\n",
+            "Enter a number2: 12\n",
+            "The sum of 12 and 12 = 24\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Simple Calculator\n",
+        "\n",
+        "#step1 : Ask user input for two numbers\n",
+        "num1 = int(input(\"Enter a number1: \"))\n",
+        "num2 = int(input(\"Enter a number2: \"))\n",
+        "\n",
+        "\n",
+        "#step2 : Perform arithmetic operations\n",
+        "Addition = num1 + num2\n",
+        "Subtraction = num1 - num2\n",
+        "Multiplication = num1 * num2\n",
+        "Division = num1 / num2 if num2 != 0 else print(\"Cannot divide by zero\")\n",
+        "\n",
+        "\n",
+        "\n",
+        " # step3 : Display the Results\n",
+        "print(\"\\n------Calculator Results----\")\n",
+        "print(f\"Addition of {num1} and {num2} =  {Addition}\")\n",
+        "print(f\"Subtraction of {num1} and {num2} = {Subtraction}\")\n",
+        "print(f\"Multiplication of {num1} and {num2} = {Multiplication}\")\n",
+        "print(f\"Division of {num1} and {num2} = {Division}\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "bfhv5fYp-P7G",
+        "outputId": "d0cf67b2-5ae4-468e-e9eb-ee2c6255fd43"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number1: 22\n",
+            "Enter a number2: 22\n",
+            "\n",
+            "------Calculator Results----\n",
+            "Addition of 22 and 22 =  44\n",
+            "Subtraction of 22 and 22 = 0\n",
+            "Multiplication of 22 and 22 = 484\n",
+            "Division of 22 and 22 = 1.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "# Simple Calculator\n",
+        "\n",
+        "# Step 1: Get user input\n",
+        "num1 = int(input(\"Enter first number: \"))\n",
+        "num2 = int(input(\"Enter second number: \"))\n",
+        "operation = input(\"Enter an operation (+, -, *, /, %, **, //): \")\n",
+        "\n",
+        "# Step 2: Perform arithmetic operations\n",
+        "print(\"\\n--- Results ---\")\n",
+        "\n",
+        "if operation == \"+\":\n",
+        "    addition = num1 + num2\n",
+        "    print(f\"Addition = {addition}\")\n",
+        "\n",
+        "elif operation == \"-\":\n",
+        "    subtraction = num1 - num2\n",
+        "    print(f\"Subtraction = {subtraction}\")\n",
+        "\n",
+        "elif operation == \"*\":\n",
+        "    multiplication = num1 * num2\n",
+        "    print(f\"Multiplication = {multiplication}\")\n",
+        "\n",
+        "elif operation == \"/\":\n",
+        "    if num2 != 0:\n",
+        "        division = num1 / num2\n",
+        "        print(f\"Division = {division}\")\n",
+        "    else:\n",
+        "        print(\"Cannot divide by zero!\")\n",
+        "\n",
+        "elif operation == \"%\":\n",
+        "    if num2 != 0:\n",
+        "        modulus = num1 % num2\n",
+        "        print(f\"Modulus = {modulus}\")\n",
+        "    else:\n",
+        "        print(\"Cannot divide by zero!\")\n",
+        "\n",
+        "elif operation == \"**\":\n",
+        "    exponent = num1 ** num2\n",
+        "    print(f\"Exponent = {exponent}\")\n",
+        "\n",
+        "elif operation == \"//\":\n",
+        "    if num2 != 0:\n",
+        "        floor_division = num1 // num2\n",
+        "        print(f\"Floor Division = {floor_division}\")\n",
+        "    else:\n",
+        "        print(\"Cannot divide by zero!\")\n",
+        "\n",
+        "else:\n",
+        "    print(\"Invalid Operation!\")\n"
+      ],
+      "metadata": {
+        "id": "TSAnou3oKobW"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
